@@ -1,0 +1,91 @@
+{
+  "hero": {
+    "title": "Professionel Handyman, Flytte- og Haveservice",
+    "subtitle": "Møbelmontering, TV-opsætning, flyttehjælp og meget mere.",
+    "quoteButton": "Få et Gratis Tilbud",
+    "callButton": "Ring Nu",
+
+    "fastResponse": "Hurtig Respons",
+    "transparentPricing": "Gennemsigtige Priser",
+    "insuredService": "Forsikret Service",
+    "professionalWork": "Professionelt Arbejde"
+  },
+  "navbar": {
+    "services": "Ydelser",
+    "howItWorks": "Sådan Virker Det",
+    "whyUs": "Hvorfor Os",
+    "contact": "Kontakt",
+    "quote": "Få Tilbud"
+  },
+
+  "services": {
+    "title": "Vores Ydelser",
+    "tvMounting": "TV Montering",
+    "furnitureAssembly": "Møbelmontering",
+    "movingAssistance": "Flyttehjælp",
+    "gardenServices": "Haveservice",
+    "homeRepairs": "Hjemmereparationer",
+    "hedgeTrimming": "Hækklipning",
+    "handymanTasks": "Handyman Opgaver",
+    "wasteRemoval": "Affaldsfjernelse"
+  },
+  "howItWorks": {
+    "title": "Sådan Virker Det",
+
+    "step1": "Modtag et Hurtigt Tilbud",
+    "step1Description": "Fortæl os om din opgave og modtag hurtigt et tilbud.",
+
+    "step2": "Vi Kontakter Dig",
+    "step2Description": "Vi kontakter dig hurtigt for at bekræfte detaljerne.",
+
+    "step3": "Opgaven Udført",
+    "step3Description": "Professionelt arbejde udført af pålidelige fagfolk."
+  },
+  "quoteForm": {
+    "title": "Få et Gratis Tilbud",
+    "subtitle": "Fortæl os om din opgave, så vender vi tilbage til dig.",
+
+    "name": "Fulde Navn",
+    "email": "E-mail",
+    "phone": "Telefonnummer",
+
+    "service": "Vælg Service",
+
+    "description": "Beskriv din opgave...",
+
+    "submit": "Anmod om Tilbud"
+  },
+  "whyChooseUs": {
+    "title": "Hvorfor Vælge FixHus?",
+
+    "fastResponse": "Hurtig Respons",
+    "fastResponseDescription": "Vi svarer hurtigt og holder dig opdateret.",
+
+    "transparentPricing": "Gennemsigtige Priser",
+    "transparentPricingDescription": "Ingen skjulte gebyrer eller overraskelser.",
+
+    "insuredService": "Forsikret Service",
+    "insuredServiceDescription": "Pålidelig og sikker service til enhver opgave.",
+
+    "professionalWork": "Professionelt Arbejde",
+    "professionalWorkDescription": "Erfarne fagfolk leverer kvalitetsarbejde."
+  },
+  "testimonials": {
+    "title": "Hvad Vores Kunder Siger",
+
+    "customer1Name": "Sarah",
+    "customer1Text": "Fremragende service og meget professionel. Kan varmt anbefales.",
+
+    "customer2Name": "Michael",
+    "customer2Text": "Hurtig respons og fair priser. Fantastisk oplevelse.",
+
+    "customer3Name": "Emma",
+    "customer3Text": "Handymanden kom til tiden og udførte et fantastisk arbejde."
+  },
+  "footer": {
+    "description": "Professionel handyman-, flytte- og haveservice.",
+    "phone": "+45 XX XX XX XX",
+    "email": "info@fixhus.dk",
+    "location": "København, Danmark"
+  }
+}

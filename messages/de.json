@@ -1,0 +1,91 @@
+{
+  "hero": {
+    "title": "Professioneller Handwerker-, Umzugs- und Gartenservice",
+    "subtitle": "Möbelmontage, TV-Montage, Umzugshilfe und mehr.",
+    "quoteButton": "Kostenloses Angebot",
+    "callButton": "Jetzt Anrufen",
+
+    "fastResponse": "Schnelle Reaktion",
+    "transparentPricing": "Transparente Preise",
+    "insuredService": "Versicherter Service",
+    "professionalWork": "Professionelle Arbeit"
+  },
+  "navbar": {
+    "services": "Dienstleistungen",
+    "howItWorks": "So Funktioniert Es",
+    "whyUs": "Warum Wir",
+    "contact": "Kontakt",
+    "quote": "Angebot Anfordern"
+  },
+
+  "services": {
+    "title": "Unsere Dienstleistungen",
+    "tvMounting": "TV-Montage",
+    "furnitureAssembly": "Möbelmontage",
+    "movingAssistance": "Umzugshilfe",
+    "gardenServices": "Gartenservice",
+    "homeRepairs": "Hausreparaturen",
+    "hedgeTrimming": "Heckenschnitt",
+    "handymanTasks": "Handwerkerarbeiten",
+    "wasteRemoval": "Abfallentsorgung"
+  },
+  "howItWorks": {
+    "title": "So Funktioniert Es",
+
+    "step1": "Schnelles Angebot Erhalten",
+    "step1Description": "Beschreiben Sie Ihre Aufgabe und erhalten Sie schnell ein Angebot.",
+
+    "step2": "Wir Kontaktieren Sie",
+    "step2Description": "Wir kontaktieren Sie kurzfristig zur Bestätigung der Details.",
+
+    "step3": "Auftrag Abgeschlossen",
+    "step3Description": "Professionelle Arbeit von zuverlässigen Fachkräften."
+  },
+  "quoteForm": {
+    "title": "Kostenloses Angebot Erhalten",
+    "subtitle": "Beschreiben Sie Ihr Projekt und wir melden uns bei Ihnen.",
+
+    "name": "Vollständiger Name",
+    "email": "E-Mail",
+    "phone": "Telefonnummer",
+
+    "service": "Dienstleistung Auswählen",
+
+    "description": "Beschreiben Sie Ihre Aufgabe...",
+
+    "submit": "Angebot Anfordern"
+  },
+  "whyChooseUs": {
+    "title": "Warum FixHus Wählen?",
+
+    "fastResponse": "Schnelle Reaktion",
+    "fastResponseDescription": "Wir antworten schnell und halten Sie informiert.",
+
+    "transparentPricing": "Transparente Preise",
+    "transparentPricingDescription": "Keine versteckten Gebühren oder Überraschungen.",
+
+    "insuredService": "Versicherter Service",
+    "insuredServiceDescription": "Zuverlässiger und sicherer Service für jede Aufgabe.",
+
+    "professionalWork": "Professionelle Arbeit",
+    "professionalWorkDescription": "Erfahrene Fachkräfte liefern hochwertige Ergebnisse."
+  },
+  "testimonials": {
+    "title": "Was Unsere Kunden Sagen",
+
+    "customer1Name": "Sarah",
+    "customer1Text": "Ausgezeichneter Service und sehr professionell. Sehr empfehlenswert.",
+
+    "customer2Name": "Michael",
+    "customer2Text": "Schnelle Reaktion und faire Preise. Tolle Erfahrung.",
+
+    "customer3Name": "Emma",
+    "customer3Text": "Der Handwerker kam pünktlich und hat hervorragende Arbeit geleistet."
+  },
+  "footer": {
+    "description": "Professionelle Handwerker-, Umzugs- und Gartenservices.",
+    "phone": "+45 XX XX XX XX",
+    "email": "info@fixhus.dk",
+    "location": "Kopenhagen, Dänemark"
+  }
+}

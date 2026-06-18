@@ -1,0 +1,91 @@
+{
+  "hero": {
+    "title": "Professional Handyman, Moving & Garden Services",
+    "subtitle": "Furniture assembly, TV mounting, moving assistance and more.",
+    "quoteButton": "Get a Free Quote",
+    "callButton": "Call Now",
+
+    "fastResponse": "Fast Response",
+    "transparentPricing": "Transparent Pricing",
+    "insuredService": "Insured Service",
+    "professionalWork": "Professional Work"
+  },
+  "navbar": {
+    "services": "Services",
+    "howItWorks": "How It Works",
+    "whyUs": "Why Us",
+    "contact": "Contact",
+    "quote": "Get Quote"
+  },
+
+  "services": {
+    "title": "Our Services",
+    "tvMounting": "TV Mounting",
+    "furnitureAssembly": "Furniture Assembly",
+    "movingAssistance": "Moving Assistance",
+    "gardenServices": "Garden Services",
+    "homeRepairs": "Home Repairs",
+    "hedgeTrimming": "Hedge Trimming",
+    "handymanTasks": "Handyman Tasks",
+    "wasteRemoval": "Waste Removal"
+  },
+  "howItWorks": {
+    "title": "How It Works",
+
+    "step1": "Receive a Fast Offer",
+    "step1Description": "Tell us about your task and receive a fast offer.",
+
+    "step2": "We Contact You",
+    "step2Description": "We'll contact you shortly to confirm details.",
+
+    "step3": "Job Completed",
+    "step3Description": "Professional work done by trusted experts."
+  },
+  "quoteForm": {
+    "title": "Get a Free Quote",
+    "subtitle": "Tell us about your project and we'll get back to you.",
+
+    "name": "Full Name",
+    "email": "Email",
+    "phone": "Phone Number",
+
+    "service": "Select Service",
+
+    "description": "Describe your task...",
+
+    "submit": "Request Quote"
+  },
+  "whyChooseUs": {
+    "title": "Why Choose FixHus?",
+
+    "fastResponse": "Fast Response",
+    "fastResponseDescription": "We respond quickly and keep you updated.",
+
+    "transparentPricing": "Transparent Pricing",
+    "transparentPricingDescription": "No hidden fees or surprises.",
+
+    "insuredService": "Insured Service",
+    "insuredServiceDescription": "Reliable and secure service for every task.",
+
+    "professionalWork": "Professional Work",
+    "professionalWorkDescription": "Experienced professionals delivering quality results."
+  },
+  "testimonials": {
+    "title": "What Our Customers Say",
+
+    "customer1Name": "Sarah",
+    "customer1Text": "Excellent service and very professional. Highly recommended.",
+
+    "customer2Name": "Michael",
+    "customer2Text": "Quick response and fair pricing. Great experience.",
+
+    "customer3Name": "Emma",
+    "customer3Text": "The handyman arrived on time and did a fantastic job."
+  },
+  "footer": {
+    "description": "Professional handyman, moving and garden services.",
+    "phone": "+45 XX XX XX XX",
+    "email": "info@fixhus.dk",
+    "location": "Copenhagen, Denmark"
+  }
+}
