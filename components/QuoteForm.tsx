@@ -32,12 +32,48 @@ export default function QuoteForm({ translations, services }: QuoteFormProps) {
     service: "",
     description: "",
   });
-  const handleSubmit = (e: React.FormEvent) => {
+
+  const [loading, setLoading] = useState(false);
+  const [success, setSuccess] = useState(false);
+  // const handleSubmit = (e: React.FormEvent) => {
+  //   e.preventDefault();
+
+  //   console.log(formData);
+
+  //   alert("Quote request submitted!");
+  // };
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
 
-    console.log(formData);
+    try {
+      setLoading(true);
 
-    alert("Quote request submitted!");
+      const response = await fetch("/api/quotes", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(formData),
+      });
+
+      const result = await response.json();
+
+      if (result.success) {
+        setSuccess(true);
+
+        setFormData({
+          name: "",
+          email: "",
+          phone: "",
+          service: "",
+          description: "",
+        });
+      }
+    } catch (error) {
+      console.error(error);
+    } finally {
+      setLoading(false);
+    }
   };
   return (
     <section id="quote" className="py-24 bg-gray-50">
@@ -62,16 +98,38 @@ export default function QuoteForm({ translations, services }: QuoteFormProps) {
           <input
             type="email"
             placeholder={translations.email}
+            value={formData.email}
+            onChange={(e) =>
+              setFormData({
+                ...formData,
+                email: e.target.value,
+              })
+            }
             className="w-full border rounded-xl p-4"
           />
 
           <input
             type="tel"
             placeholder={translations.phone}
+            value={formData.phone}
+            onChange={(e) =>
+              setFormData({
+                ...formData,
+                phone: e.target.value,
+              })
+            }
             className="w-full border rounded-xl p-4"
           />
-
-          <select className="w-full border rounded-xl p-4" defaultValue="">
+          <select
+            value={formData.service}
+            onChange={(e) =>
+              setFormData({
+                ...formData,
+                service: e.target.value,
+              })
+            }
+            className="w-full border rounded-xl p-4"
+          >
             <option value="" disabled>
               {translations.service}
             </option>
@@ -99,6 +157,13 @@ export default function QuoteForm({ translations, services }: QuoteFormProps) {
           <textarea
             rows={5}
             placeholder={translations.description}
+            value={formData.description}
+            onChange={(e) =>
+              setFormData({
+                ...formData,
+                description: e.target.value,
+              })
+            }
             className="w-full border rounded-xl p-4"
           />
 
@@ -106,8 +171,13 @@ export default function QuoteForm({ translations, services }: QuoteFormProps) {
             type="submit"
             className="w-full bg-[#4CAF50] text-white py-4 rounded-xl font-semibold"
           >
-            {translations.submit}
+            {loading ? "Sending..." : translations.submit}{" "}
           </button>
+          {success && (
+            <p className="text-green-600 text-center">
+              Quote request sent successfully!
+            </p>
+          )}
         </form>
       </div>
     </section>
