@@ -42,18 +42,23 @@
     "step3Description": "Professionelle Arbeit von zuverlässigen Fachkräften."
   },
   "quoteForm": {
-    "title": "Kostenloses Angebot Erhalten",
-    "subtitle": "Beschreiben Sie Ihr Projekt und wir melden uns bei Ihnen.",
+    "title": "Kostenloses Angebot erhalten",
+    "subtitle": "Erzählen Sie uns von Ihrem Projekt und wir melden uns bei Ihnen.",
 
     "name": "Vollständiger Name",
     "email": "E-Mail",
     "phone": "Telefonnummer",
-
-    "service": "Dienstleistung Auswählen",
-
+    "service": "Service auswählen",
     "description": "Beschreiben Sie Ihre Aufgabe...",
+    "submit": "Angebot anfordern",
 
-    "submit": "Angebot Anfordern"
+    "nameRequired": "Name ist erforderlich",
+    "emailRequired": "E-Mail ist erforderlich",
+    "invalidEmail": "Ungültige E-Mail-Adresse",
+    "serviceRequired": "Bitte wählen Sie einen Service aus",
+
+    "sending": "Wird gesendet...",
+    "success": "Anfrage erfolgreich gesendet!"
   },
   "whyChooseUs": {
     "title": "Warum FixHus Wählen?",

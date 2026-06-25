@@ -48,12 +48,17 @@
     "name": "Full Name",
     "email": "Email",
     "phone": "Phone Number",
-
     "service": "Select Service",
-
     "description": "Describe your task...",
+    "submit": "Request Quote",
 
-    "submit": "Request Quote"
+    "nameRequired": "Name is required",
+    "emailRequired": "Email is required",
+    "invalidEmail": "Invalid email address",
+    "serviceRequired": "Please select a service",
+
+    "sending": "Sending...",
+    "success": "Quote request sent successfully!"
   },
   "whyChooseUs": {
     "title": "Why Choose FixHus?",

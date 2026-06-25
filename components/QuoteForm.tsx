@@ -11,6 +11,14 @@ type QuoteFormProps = {
     service: string;
     description: string;
     submit: string;
+
+    nameRequired: string;
+    emailRequired: string;
+    invalidEmail: string;
+    serviceRequired: string;
+
+    sending: string;
+    success: string;
   };
 
   services: {
@@ -35,6 +43,42 @@ export default function QuoteForm({ translations, services }: QuoteFormProps) {
 
   const [loading, setLoading] = useState(false);
   const [success, setSuccess] = useState(false);
+  const [errors, setErrors] = useState({
+    name: "",
+    email: "",
+    service: "",
+  });
+  const validateForm = () => {
+    const newErrors = {
+      name: "",
+      email: "",
+      service: "",
+    };
+
+    let isValid = true;
+
+    if (!formData.name.trim()) {
+      newErrors.name = translations.nameRequired;
+      isValid = false;
+    }
+
+    if (!formData.email.trim()) {
+      newErrors.email = translations.emailRequired;
+      isValid = false;
+    } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.email)) {
+      newErrors.email = translations.invalidEmail;
+      isValid = false;
+    }
+
+    if (!formData.service) {
+      newErrors.service = translations.serviceRequired;
+      isValid = false;
+    }
+
+    setErrors(newErrors);
+
+    return isValid;
+  };
   // const handleSubmit = (e: React.FormEvent) => {
   //   e.preventDefault();
 
@@ -44,7 +88,9 @@ export default function QuoteForm({ translations, services }: QuoteFormProps) {
   // };
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-
+    if (!validateForm()) {
+      return;
+    }
     try {
       setLoading(true);
 
@@ -94,7 +140,7 @@ export default function QuoteForm({ translations, services }: QuoteFormProps) {
             onChange={(e) => setFormData({ ...formData, name: e.target.value })}
             className="w-full border rounded-xl p-4"
           />
-
+          {errors.name && <p className="text-red-500 text-sm">{errors.name}</p>}
           <input
             type="email"
             placeholder={translations.email}
@@ -107,7 +153,9 @@ export default function QuoteForm({ translations, services }: QuoteFormProps) {
             }
             className="w-full border rounded-xl p-4"
           />
-
+          {errors.email && (
+            <p className="text-red-500 text-sm">{errors.email}</p>
+          )}
           <input
             type="tel"
             placeholder={translations.phone}
@@ -153,7 +201,9 @@ export default function QuoteForm({ translations, services }: QuoteFormProps) {
 
             <option value="waste-removal">{services.wasteRemoval}</option>
           </select>
-
+          {errors.service && (
+            <p className="text-red-500 text-sm">{errors.service}</p>
+          )}
           <textarea
             rows={5}
             placeholder={translations.description}

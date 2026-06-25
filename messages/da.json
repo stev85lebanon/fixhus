@@ -43,17 +43,22 @@
   },
   "quoteForm": {
     "title": "Få et Gratis Tilbud",
-    "subtitle": "Fortæl os om din opgave, så vender vi tilbage til dig.",
+    "subtitle": "Fortæl os om din opgave, så vender vi tilbage.",
 
     "name": "Fulde Navn",
-    "email": "E-mail",
+    "email": "Email",
     "phone": "Telefonnummer",
-
     "service": "Vælg Service",
-
     "description": "Beskriv din opgave...",
+    "submit": "Anmod om Tilbud",
 
-    "submit": "Anmod om Tilbud"
+    "nameRequired": "Navn er påkrævet",
+    "emailRequired": "Email er påkrævet",
+    "invalidEmail": "Ugyldig emailadresse",
+    "serviceRequired": "Vælg venligst en service",
+
+    "sending": "Sender...",
+    "success": "Din forespørgsel er sendt!"
   },
   "whyChooseUs": {
     "title": "Hvorfor Vælge FixHus?",
